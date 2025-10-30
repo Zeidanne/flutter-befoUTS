@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:tugas_2/pages/instagram_profile.dart';
+import 'package:tugas_2/tugas2/instagram_profile.dart';
+
 
 void main() {
   runApp(const MyApp());
@@ -8,7 +9,6 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         fontFamily: 'instagram_sans',
       ),
-      home: const InstagramProfile(),
+      home: InstagramProfilePage(),
     );
   }
 }

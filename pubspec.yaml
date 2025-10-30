@@ -79,7 +79,9 @@ flutter:
       fonts:
         - asset: assets\fonts\Instagram Sans.ttf
         - asset: assets\fonts\Instagram Sans Bold.ttf
-          
+
+  assets:
+    - assets/images/
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
